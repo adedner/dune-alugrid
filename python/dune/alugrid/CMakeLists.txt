@@ -23,5 +23,5 @@ if( DUNE_ENABLE_PYTHONMODULE_PRECOMPILE )
 endif()
 
 if(SKBUILD)
-  install(TARGETS _alugrid LIBRARY DESTINATION python/dune/alugrid)
+  install(TARGETS _alugrid LIBRARY DESTINATION dune/alugrid)
 endif()
